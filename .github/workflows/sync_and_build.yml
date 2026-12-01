@@ -3,7 +3,7 @@ name: Sync and Build
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 11 * * *' # 每天 UTC 11:00 (北京 19:00 / 美西 04:00)
+    - cron: '41 19 21 * *' # 每月 21 日 UTC 19:41（北京时间每月 22 日 03:41）
 
 env:
   UPSTREAM_REPO: "https://github.com/reF1nd/sing-box.git"
